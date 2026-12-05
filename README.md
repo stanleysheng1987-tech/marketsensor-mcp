@@ -57,7 +57,7 @@ If your client cannot use the OAuth flow, manage a scoped personal token at [MCP
 
 ## Registry metadata
 
-[server.json](server.json) is prepared metadata for a remote-server submission to the [official MCP Registry](https://github.com/modelcontextprotocol/registry). Publishing requires control of the `ai.marketsensor` namespace and is a separate step. This repository does not claim that the metadata has been submitted or accepted. Platform app directories have their own review and release processes.
+[server.json](server.json) describes the hosted service registered in the [official MCP Registry](https://registry.modelcontextprotocol.io/) as **`ai.marketsensor/research`**, version **1.0.0**, published December 5, 2026 using domain ownership verification. Registry registration is metadata discovery, not an endorsement or an app-directory approval. Platform app directories have their own review and release processes.
 
 ## Privacy and support
 
