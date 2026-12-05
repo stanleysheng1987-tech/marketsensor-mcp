@@ -1,0 +1,5 @@
+# Prefer the interactive OAuth connection described in README.md.
+# Optional personal-token configuration: the token itself is never stored here.
+[mcp_servers.marketsensor]
+url = "https://marketsensor.ai/mcp"
+bearer_token_env_var = "MARKETSENSOR_MCP_TOKEN"
