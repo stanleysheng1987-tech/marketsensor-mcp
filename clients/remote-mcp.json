@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "marketsensor": {
+      "type": "streamable-http",
+      "url": "https://marketsensor.ai/mcp"
+    }
+  }
+}
