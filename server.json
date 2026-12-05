@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.marketsensor/research",
+  "title": "MarketSensor",
+  "description": "US stock and ETF research, market breadth and published reports with your MarketSensor account.",
+  "version": "1.0.0",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://marketsensor.ai/mcp" }
+  ]
+}
