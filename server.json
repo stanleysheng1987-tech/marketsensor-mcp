@@ -5,6 +5,14 @@
   "description": "US stock and ETF research, market breadth and published reports with your MarketSensor account.",
   "version": "1.0.0",
   "remotes": [
-    { "type": "streamable-http", "url": "https://marketsensor.ai/mcp" }
-  ]
+    {
+      "type": "streamable-http",
+      "url": "https://marketsensor.ai/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/stanleysheng1987-tech/marketsensor-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://marketsensor.ai/mcp/docs?lang=en"
 }
