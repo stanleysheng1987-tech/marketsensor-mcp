@@ -1,0 +1,9 @@
+{
+  "description": "Tool-call examples for an already authenticated MCP client. These are not returned data or performance claims.",
+  "calls": [
+    { "name": "get_market_breadth", "arguments": {} },
+    { "name": "get_stock_report", "arguments": { "symbol": "NVDA", "language": "en", "section": "technical" } },
+    { "name": "get_stock_changes", "arguments": { "symbol": "AAPL", "language": "en" } },
+    { "name": "get_account_usage", "arguments": {} }
+  ]
+}
