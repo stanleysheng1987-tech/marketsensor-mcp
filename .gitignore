@@ -1,0 +1,8 @@
+.env
+.env.*
+*.log
+*.pem
+*.key
+credentials*
+node_modules/
+.DS_Store
